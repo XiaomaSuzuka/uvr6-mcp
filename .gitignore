@@ -1,0 +1,10 @@
+UVR-exports/
+*.wav
+*.flac
+*.mp3
+*.ckpt
+*.pth
+*.onnx
+*.th
+.env
+node_modules/
